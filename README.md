@@ -1,4 +1,4 @@
-# AWS CloudFormation – Creating EC2 & Security Group Demo
+# AWS CloudFormation – Creating EC2 & Security Group
 
 This project contains my first AWS CloudFormation (CFT) YAML template that deploys:
 - A Security Group allowing SSH (22) and HTTP (80)
@@ -24,5 +24,6 @@ File: `template.yaml`
 7. Verify the EC2 and Security Group under EC2 console
 
 #### Screenshots : 
-![]
-![Stack Success] (Screenshots/Yaml_suceeded.PNG)
+![Creation in progress](./Screenshots/Creation_inprogress.PNG)
+![Stack Success](./Screenshots/Yaml_suceeded.PNG)
+![Ec2 Running](./Screenshots/Ec2_up.PNG)
